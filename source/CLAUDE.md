@@ -21,7 +21,7 @@ Licenza: proprietaria (vedi LICENSE.txt). Non rimuovere le note di copyright.
 4. Aggiorna il service-worker quando aggiungi/rinomini file.
 5. Commit atomici, messaggi in italiano, prefissi: `feat:`, `fix:`, `style:`, `docs:`, `refactor:`.
 6. A ogni feature completata: testare offline (PWA), su mobile (375px) e desktop.
-7. Nessun tracker nuovo. Mantieni gtag e Clarity esistenti.
+7. Nessun tracker: gtag e Clarity sono stati rimossi, non reinserirli.
 
 ## Stile codice
 - Funzioni piccole, nomi parlanti in inglese (variabili) ma stringhe UI in italiano.

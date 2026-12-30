@@ -45,7 +45,6 @@ cpSync(join(ROOT, 'native', 'native.js'), join(OUT, 'native.js'));
 /* ---------- index.html ---------- */
 let html = readFileSync(join(OUT, 'index.html'), 'utf8');
 
-html = replace(html, /\s*<!-- Google tag \(gtag\.js\)[\s\S]*?<!-- Microsoft Clarity[\s\S]*?<\/script>/, '\n', 'analytics');
 html = replace(html, /<script>\s*if \('serviceWorker' in navigator\)[\s\S]*?<\/script>/, '', 'service worker');
 html = replace(html, /<link rel="manifest"[^>]*>\s*/, '', 'manifest');
 html = replace(html, 'Doppio click e parti!!!', 'Doppio tocco e parti!!!', 'nota iniziale');
