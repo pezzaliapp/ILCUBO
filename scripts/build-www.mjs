@@ -47,6 +47,8 @@ let html = readFileSync(join(OUT, 'index.html'), 'utf8');
 
 html = replace(html, /<script>\s*if \('serviceWorker' in navigator\)[\s\S]*?<\/script>/, '', 'service worker');
 html = replace(html, /<link rel="manifest"[^>]*>\s*/, '', 'manifest');
+/* Il link porta alla pagina privacy delle app web: l'app iOS ha la propria (docs/privacy.html). */
+html = replace(html, /<p class="web-privacy"[\s\S]*?<\/p>\s*/, '', 'link privacy web');
 html = replace(html, 'Doppio click e parti!!!', 'Doppio tocco e parti!!!', 'nota iniziale');
 html = replace(html, 'una PWA di pezzaliAPP.com', 'un’app di pezzaliAPP.com', 'piè di pagina');
 html = replace(html, 'minimum-scale=1.0" />', 'minimum-scale=1.0,viewport-fit=cover" />', 'viewport');
